@@ -1,0 +1,33 @@
+# Core Gmail & Google API dependencies
+google-auth==2.40.3
+google-auth-oauthlib==1.2.2
+google-auth-httplib2==0.2.0
+google-api-python-client==2.185.0
+
+# HTTP requests and parsing
+requests==2.32.5
+beautifulsoup4==4.14.0
+
+# Data handling and logging
+pandas==2.3.3
+python-dateutil==2.9.0.post0
+tqdm==4.67.1
+
+# Optional: for logging and colored output
+colorama==0.4.6
+
+# For future steps (Stage 2 & 3 upgrades)
+scikit-learn==1.7.2
+numpy==2.3.4
+matplotlib==3.10.7
+streamlit==1.50.0
+apscheduler==3.11.0
+
+# Optional but useful for cloud & async tasks
+Flask==3.1.2
+gunicorn==22.0.0
+
+# Additional dependencies for web scraping and automation
+selenium==4.21.0
+webdriver-manager==4.0.2
+plotly==5.22.0

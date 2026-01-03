@@ -1,0 +1,5 @@
+{
+  "domains": ["@bank.com", "@linkedin.com"],
+  "senders": ["noreply@company.com", "alerts@service.com"],
+  "keywords": ["invoice", "statement", "receipt"]
+}
